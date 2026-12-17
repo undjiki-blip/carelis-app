@@ -1,0 +1,17 @@
+{
+  "name": "Carelis — Contrôle de gestion",
+  "short_name": "Carelis",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#14243d",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/carelis-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
